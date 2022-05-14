@@ -1,8 +1,8 @@
 # Backend
-## Build
-
+* Dev env:
+  * mvn clean install [-DSkipTests]
+  * java -jar <generated jar>
 # Frontend
-## Build/Run
 * Dev env: 
   * npm i; 
   * npm run build
