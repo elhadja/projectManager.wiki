@@ -15,7 +15,7 @@ Note: **Heroku must be connected to the github repository**
 ### With Heroku CLI
 * Heroku login
 * Checkout to the branch you want to deploy (main for example)
-* git subtree push --prefix=PMBackend <environnement-remote> master
+* git subtree push --prefix=PMBackend environnement-remote master
 ## Staging environnement
 * URL: https://still-brushlands-21859.herokuapp.com/
 * Production branch: main
