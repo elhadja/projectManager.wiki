@@ -9,7 +9,12 @@ To deploy the fronend app, you just need to push your changes to the production 
 * Production Branch: dfrontend
 # Backend
 ## Deploy with Heroku
+### With Github
 To deploy the backend app, you just need to push your changes to the production branch (cf avalable environnements). Currently automatic deploy not working, so you have to manualy deploy the production branch from Heroku's site.
+### With Heroku CLI
+* Heroku login
+* Checkout to the branch you want to deploy (main for example)
+* git subtree push --prefix=PMBackend <environnement-remote> master
 ## Staging environnement
 * URL: https://still-brushlands-21859.herokuapp.com/
 * Production branch: main
